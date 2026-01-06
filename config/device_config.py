@@ -1,4 +1,7 @@
-# Emotiv Insight设备参数
-DEVICE_CHANNELS = ["AF3", "AF4", "P7", "P8", "O1"]  # 通道名称
-SAMPLE_RATE = 128  # 采样率（Hz）
+# DEAP 数据集 32 通道配置 (Biosemi 系统)
+DEVICE_CHANNELS = [
+    'Fp1', 'AF3', 'F3', 'F7', 'FC5', 'FC1', 'C3', 'T7', 'CP5', 'CP1', 'P3', 'P7', 'PO3', 'O1', 'Oz', 'Pz',
+    'Fp2', 'AF4', 'Fz', 'F4', 'F8', 'FC6', 'FC2', 'Cz', 'C4', 'T8', 'CP6', 'CP2', 'P4', 'P8', 'PO4', 'O2'
+]
+SAMPLE_RATE = 128  # DEAP 数据集采样率
 IMPEDANCE_THRESHOLD = 5000  # 阻抗阈值（Ω），超过则报警
